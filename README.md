@@ -13,11 +13,9 @@
 
 ## About
 
-AI/ML Engineer with a First Class MSc in Computer Science (Data Analytics) from the University of Galway, Ireland.
+AI/ML Engineer with a First Class MSc in Computer Science from the University of Galway, Ireland.
 
 My work spans machine learning, natural language processing, deep learning, agentic AI and software engineering. My research focuses on improving language model performance through iterative feedback, multi-agent collaboration and computationally efficient architectures.
-
-Currently working on language model evaluation, knowledge assessment and agentic systems at Writers' Bloc.
 
 ---
 
@@ -117,26 +115,18 @@ A collection of machine learning, deep learning and data science experiments.
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**Data Analytics & Visualisation**
+**Data Visualisation**
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 
 ---
 
-## Research & Current Work
+## Research
 
-### Writers' Bloc
+### MSc Dissertation | University of Galway
 
-**AI Intern**
-
-Working on language model knowledge assessment, evaluation benchmarks and multi-agent frameworks.
-
-### University of Galway
-
-**MSc Dissertation**
-
-*Can Small Language Models Improve Code Generation via Iterative Multi-Agent Feedback?*
+**Can Small Language Models Improve Code Generation via Iterative Multi-Agent Feedback?**
 
 Investigating the effectiveness of iterative execution feedback and multi-agent collaboration in improving small language model code generation performance.
 
@@ -152,13 +142,13 @@ Investigating the effectiveness of iterative execution feedback and multi-agent 
 
 ---
 
-## Education & Certifications
+## Education
 
-| Qualification | Institution | Year |
-|---|---|---|
-| MSc Computer Science (Data Analytics), First Class Honours | University of Galway | 2026 |
-| AWS Certified Cloud Practitioner | Amazon Web Services | 2023 |
-| Employability Award | University of Galway | 2026 |
+| Qualification | University |
+|---|---|
+| MSc Computer Science, First Class Honours | University of Galway |
+| BE Computer Engineering | University of Mumbai |
+| Honours in Data Science | University of Mumbai |
 
 ---
 
