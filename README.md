@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="./neural_header_lavender_green.svg" />
+<img width="100%" src="./neural_header.svg" />
 
 [Portfolio](https://dhruvdesai18.github.io/myportfolio/) · [LinkedIn](https://www.linkedin.com/in/dhruvatuldesai18) · [X](https://x.com/_dhruvdesai18_)
 
