@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=160&section=header&text=Dhruv%20Atul%20Desai&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20Galway,%20Ireland&descAlignY=65&descSize=16" />
+<img width="100%" src="./animated_neural_header.svg" />
 
 [Portfolio](https://dhruvdesai18.github.io/myportfolio/) · [LinkedIn](https://www.linkedin.com/in/dhruvatuldesai18) · [X](https://x.com/_dhruvdesai18_)
 
